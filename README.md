@@ -479,7 +479,7 @@ This lab is for **authorized security testing and educational purposes only**.
 
 **Eyosiyas Yilma**
 - GitHub: [@Eyosi47](https://github.com/Eyosi47)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)
+- LinkedIn: https://www.linkedin.com/in/eyosiyas-yilma-81923934b
 - Email: eyosiyasyilma99@gmail.com
 
 ## 🎓 Use Case
@@ -493,13 +493,5 @@ This project demonstrates:
 - ✅ Automated security testing
 - ✅ Professional security reporting
 
-**Perfect for demonstrating cybersecurity skills in:**
-- Security Engineer roles
-- Penetration Tester positions
-- Infrastructure Security positions
-- Cloud Security roles
-- DevSecOps positions
 
----
 
-**Made with 🔒 for security professionals building impressive portfolios**
