@@ -1,0 +1,24 @@
+# AWS Cloud Security Lab Configuration
+# Copy this file to terraform.tfvars and customize
+
+# AWS Region
+aws_region = "us-east-1"
+
+# Project Configuration
+project_name = "security-lab"
+environment  = "lab"
+
+# Network Configuration
+vpc_cidr = "10.100.0.0/16"
+
+# EC2 Configuration
+instance_type         = "t3.small"   # LAMP server
+pentest_instance_type = "t3.medium"  # Kali Linux
+
+# SSH Key Name (must exist in AWS)
+key_name = "your-key-name-here"
+
+# Allowed SSH CIDR (IMPORTANT: Change to your IP!)
+# Get your IP: curl ifconfig.me
+allowed_ssh_cidr = ["0.0.0.0/0"]  # CHANGE THIS for security!
+# Example: allowed_ssh_cidr = ["203.0.113.0/24"]
