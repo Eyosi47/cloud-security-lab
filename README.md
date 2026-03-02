@@ -453,27 +453,8 @@ nmap -T3 --max-retries 2 $TARGET
 - [Metasploit Unleashed](https://www.offensive-security.com/metasploit-unleashed/)
 - [OWASP Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 
-## 🤝 Contributing
 
-Contributions welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
 
-## 📄 License
-
-MIT License - Feel free to use for learning and portfolio purposes.
-
-## ⚠️ Legal Disclaimer
-
-This lab is for **authorized security testing and educational purposes only**. 
-
-- Only test systems you own or have explicit permission to test
-- Unauthorized penetration testing is illegal
-- Follow all applicable laws and regulations
-- Use responsibly and ethically
 
 ## 👤 Author
 
@@ -482,16 +463,6 @@ This lab is for **authorized security testing and educational purposes only**.
 - LinkedIn: https://www.linkedin.com/in/eyosiyas-yilma-81923934b
 - Email: eyosiyasyilma99@gmail.com
 
-## 🎓 Use Case
-
-This project demonstrates:
-- ✅ Security hardening expertise (CIS, OWASP, STIGs)
-- ✅ Penetration testing methodology
-- ✅ Infrastructure as Code proficiency
-- ✅ Vulnerability assessment skills
-- ✅ Network security understanding
-- ✅ Automated security testing
-- ✅ Professional security reporting
 
 
 
